@@ -1,0 +1,30 @@
+# ===== 站点基本信息（改这里即可）=====
+title: 赵超课题组
+subtitle: 工业人工智能 · 智能故障诊断
+affiliation: 东北大学 机械工程与自动化学院
+lab: 航空动力装备振动及控制教育部重点实验室
+description: 东北大学赵超课题组主页：智能故障诊断、领域泛化、数模混合建模及其在高端装备中的应用。
+lang: zh-CN
+email: your_email@example.com        # 改成真实邮箱
+address: 辽宁省沈阳市 东北大学      # 请补充到楼栋/房间号
+github: "https://github.com/CHAOZHAO-1/LIDI-Lab-Web"
+
+# ===== 部署地址 =====
+# 仓库名为 <用户名>.github.io 时：url 填 https://<用户名>.github.io，baseurl 留空
+# 仓库为其他名字（项目页）时：baseurl 填 /仓库名
+url: "https://chaozhao-1.github.io"
+baseurl: "/LIDI-Lab-Web"
+
+# ===== 导航栏 =====
+nav:
+  - { title: 首页, url: / }
+  - { title: 研究方向, url: /research/ }
+  - { title: 论文成果, url: /publications/ }
+  - { title: 团队成员, url: /members/ }
+  - { title: 开源数据集与代码, url: /datasets/ }
+  - { title: 新闻动态, url: /news/ }
+  - { title: 招生与联系, url: /join/ }
+
+markdown: kramdown
+permalink: pretty
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]

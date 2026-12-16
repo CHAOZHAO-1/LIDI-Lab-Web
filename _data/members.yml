@@ -1,0 +1,28 @@
+# 团队成员。按分组维护；photo 可选（放到 assets/img/members/ 下，例如 /assets/img/members/zhangsan.jpg）
+# 没有照片时自动显示姓名首字。分组下没有成员时该分组不显示。
+
+- group: 课题组负责人
+  leader: true
+  people:
+    - name: 赵超
+      role: 副教授
+      photo: ""
+      bio:
+        - 东北大学机械工程与自动化学院副教授，航空动力装备振动及控制教育部重点实验室（2025.4 起）
+        - 华中科技大学机械工程博士（2019.9–2025.3）；米兰理工大学联合培养（2023.8–2024.8，合作导师 Enrico Zio）
+        - 研究兴趣：工业人工智能、数模混合建模及其在高端装备中的应用，主要方向为智能故障诊断与领域泛化
+      email: your_email@example.com
+      homepage: ""
+
+- group: 博士研究生
+  people: []
+  # 示例（取消注释并修改）：
+  # - { name: 张三, role: 2026级博士, research: "跨工况故障诊断", photo: "", email: "" }
+
+- group: 硕士研究生
+  people: []
+  # - { name: 李四, role: 2026级硕士, research: "转子碰摩诊断", photo: "", email: "" }
+
+- group: 毕业生
+  people: []
+  # - { name: 王五, role: 2026届硕士, research: "", destination: "去向：某某公司" }
