@@ -1,10 +1,28 @@
 # 开源数据集与代码。link 为空时显示“即将发布”。
-- name: 开源泛机械类故障诊断与预测数据集手册
-  desc: 汇总整理公开的机械故障诊断与预测数据集，给出采集条件、故障类型、格式与使用说明，便于研究者快速选用与复现。
-  tags: [数据集手册, 故障诊断, 预测]
+- name: XXXXXX
+  desc: XXXXXXX
+  tags: [XXXX, XXXX, XXX]
   link: ""
-  note: 与东北大学马辉教授团队合作
+  note: XXXXXX
 
+- name: XXXXXX
+  desc: XXXXXXX
+  tags: [XXXX, XXXX, XXX]
+  link: ""
+  note: XXXXXX
+
+- name: XXXXXX
+  desc: XXXXXXX
+  tags: [XXXX, XXXX, XXX]
+  link: ""
+  note: XXXXXX
+
+- name: XXXXXX
+  desc: XXXXXXX
+  tags: [XXXX, XXXX, XXX]
+  link: ""
+  note: XXXXXX
+  
 # - name: 某某方法官方代码
 #   desc: 一句话说明
 #   tags: [PyTorch, 域泛化]
