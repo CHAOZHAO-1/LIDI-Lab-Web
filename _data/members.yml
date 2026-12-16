@@ -8,19 +8,23 @@
       role: 副教授
       photo: ""
       bio:
-        - 东北大学机械工程与自动化学院副教授，
-        - 华中科技大学机械工程博士（2019.9–2025.3）；米兰理工大学联合培养（2023.8–2024.8，合作导师 Enrico Zio）
+        - 中南大学本科；华中科技大学硕博连读（导师 加拿大工程院院士沈卫明教授）；米兰理工大学联合培养（导师 意大利工程院院士Enrico Zio 教授）        
         - 研究兴趣：工业人工智能、数模混合建模及其在高端装备中的应用，主要方向为智能故障诊断与领域泛化
       email: zhaoc@me.neu.edu.cn
       homepage: ""
 
 - group: 硕士研究生
   people:  
-  - { name: 张三, role: 2026级博士, research: "跨工况故障诊断", photo: "", email: "" }
-  - { name: 张三, role: 2026级博士, research: "跨工况故障诊断", photo: "", email: "" }
+  - { name: 范钟华, role: 2026级硕士, research: "跨工况故障诊断", photo: "", email: "" }
+  - { name: 周超, role: 2026级硕士, research: "跨工况故障诊断", photo: "", email: "" }
+  - { name: 袁乐乐, role: 2027级硕士, research: "跨工况故障诊断", photo: "", email: "" }
+  - { name: 郑鹭慧, role: 2027级硕士, research: "跨工况故障诊断", photo: "", email: "" }
+  - { name: 柳慧媛, role: 2027级硕士, research: "跨工况故障诊断", photo: "", email: "" }
+  - { name: 昝永琪, role: 2027级硕士, research: "跨工况故障诊断", photo: "", email: "" }
 
 - group: 本科实习生
   people: 
-  - { name: 李四, role: 2026级硕士, research: "转子碰摩诊断", photo: "", email: "" }
-  - { name: 李四, role: 2026级硕士, research: "转子碰摩诊断", photo: "", email: "" }
-  - { name: 李四, role: 2026级硕士, research: "转子碰摩诊断", photo: "", email: "" }
+  - { name: 袁睿楠, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
+  - { name: 何浩宇, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
+  - { name: 陈德豪, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
+  - { name: 万文琪, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
