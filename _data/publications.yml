@@ -1,13 +1,82 @@
-# 论文成果。每条一个条目，网站自动按年份倒序分组。
-# 作者里课题组成员建议加粗，用 **姓名** 即可；通讯作者可在姓名后加 *。
-# 下面是格式示例，请替换为真实论文（当前为空，页面会显示“持续更新中”）。
-#
-# - year: 2026
-#   title: 论文题目
-#   authors: "**赵超***, 张三, 李四"
-#   venue: "期刊或会议名, 卷(期): 页码"
-#   links:
-#     - { name: 论文, url: "https://doi.org/..." }
-#     - { name: 代码, url: "https://github.com/..." }
-#     - { name: PDF, url: "" }
-[]
+# 论文成果：网站自动按年份倒序分组。
+# 第一作者论文共 16 篇（2025 版中科院分区）：ESI 热点 1 篇，ESI 高被引 5 篇；中科院一区 12 篇，二区 3 篇，三区 1 篇。
+
+- year: 2026
+  title: "Adaptive Generalization: An Active Perception Framework for Robust Intelligent Fault Diagnosis under Dynamic Environments"
+  authors: "**C. Zhao**, W. Shen, E Zio, H Ma"
+  venue: "Engineering Applications of Artificial Intelligence | 影响因子 9 · 中科院一区 Top"
+
+- year: 2025
+  title: "Multimodal unified generalization and translation network for intelligent fault diagnosis under dynamic environments"
+  authors: "**C. Zhao**, W. Shen, E Zio, H Ma"
+  venue: "Engineering Applications of Artificial Intelligence | 影响因子 9 · 中科院一区 Top"
+
+- year: 2025
+  title: "Environment-Aware graph relational reasoning for interpretable and generalizable mechanical transmission system distributed fault diagnosis"
+  authors: "**C. Zhao**, W. Shen, E Zio, H Ma"
+  venue: "Expert Systems with Applications | 影响因子 9.4 · 中科院一区 Top"
+
+- year: 2024
+  title: "Domain Generalization for Cross-Domain Fault Diagnosis: an Application-oriented Perspective and a Benchmark Study"
+  authors: "**C. Zhao**, E Zio, W. Shen"
+  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · ESI 热点/高被引论文"
+
+- year: 2024
+  title: "Imbalanced domain generalization via Semantic-Discriminative augmentation for intelligent fault diagnosis"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "Advanced Engineering Informatics | 影响因子 9.9 · 中科院一区 Top · ESI 高被引论文"
+
+- year: 2024
+  title: "A federated distillation domain generalization framework for machinery fault diagnosis with data privacy"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "Engineering Applications of Artificial Intelligence | 影响因子 9 · 中科院一区 Top"
+
+- year: 2024
+  title: "Multi-domain Class-imbalance Generalization with Fault Relationship-induced Augmentation for Intelligent Fault Diagnosis"
+  authors: "**C. Zhao**, E Zio, W. Shen"
+  venue: "IEEE Transactions on Instrumentation and Measurement | 影响因子 7 · 中科院二区 Top"
+
+- year: 2023
+  title: "Federated Domain Generalization: A Secure and Robust Framework for Intelligent Fault Diagnosis"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "IEEE Transactions on Industrial Informatics | 影响因子 9.9 · 中科院一区 Top"
+
+- year: 2023
+  title: "Mutual-assistance Semisupervised Domain Generalization Network for Intelligent Fault Diagnosis under Unseen Working Conditions"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "Mechanical Systems and Signal Processing | 影响因子 10.2 · 中科院一区 Top"
+
+- year: 2022
+  title: "A domain generalization network combing invariance and specificity towards real-time intelligent fault diagnosis"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "Mechanical Systems and Signal Processing | 影响因子 10.2 · 中科院一区 Top · ESI 高被引论文"
+
+- year: 2022
+  title: "Adversarial Mutual Information-Guided Single Domain Generalization Network for Intelligent Fault Diagnosis"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "IEEE Transactions on Industrial Informatics | 影响因子 9.9 · 中科院一区 Top · ESI 高被引论文"
+
+- year: 2022
+  title: "Dual Adversarial Network for Cross-Domain Open Set Fault Diagnosis"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · ESI 高被引论文"
+
+- year: 2022
+  title: "Adaptive open set domain generalization network: Learning to diagnose unknown faults under unknown working conditions"
+  authors: "**C. Zhao**, W. Shen"
+  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top"
+
+- year: 2022
+  title: "A balanced and weighted alignment network for partial transfer fault diagnosis"
+  authors: "**C. Zhao**, G. Liu, W. Shen"
+  venue: "ISA Transactions | 影响因子 6.6 · 中科院二区 Top"
+
+- year: 2021
+  title: "A Multi-Representation-Based Domain Adaptation Network for Fault Diagnosis"
+  authors: "**C. Zhao**, G. Liu, W. Shen, L. Gao"
+  venue: "Measurement | 影响因子 6.1 · 中科院二区 Top"
+
+- year: 2021
+  title: "A dual-view alignment-based domain adaptation network for fault diagnosis"
+  authors: "**C. Zhao**, G. Liu, W. Shen"
+  venue: "Measurement Science and Technology | 影响因子 3.7 · 中科院三区"
