@@ -19,12 +19,12 @@
 - year: 2024
   title: "Domain Generalization for Cross-Domain Fault Diagnosis: an Application-oriented Perspective and a Benchmark Study"
   authors: "**C. Zhao**, E Zio, W. Shen"
-  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · ESI 热点/高被引论文"
+  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · <b style='color:#d92d20'>ESI 热点/高被引论文</b>"
 
 - year: 2024
   title: "Imbalanced domain generalization via Semantic-Discriminative augmentation for intelligent fault diagnosis"
   authors: "**C. Zhao**, W. Shen"
-  venue: "Advanced Engineering Informatics | 影响因子 9.9 · 中科院一区 Top · ESI 高被引论文"
+  venue: "Advanced Engineering Informatics | 影响因子 9.9 · 中科院一区 Top · <b style='color:#d92d20'>ESI 高被引论文</b>"
 
 - year: 2024
   title: "A federated distillation domain generalization framework for machinery fault diagnosis with data privacy"
@@ -49,17 +49,17 @@
 - year: 2022
   title: "A domain generalization network combing invariance and specificity towards real-time intelligent fault diagnosis"
   authors: "**C. Zhao**, W. Shen"
-  venue: "Mechanical Systems and Signal Processing | 影响因子 10.2 · 中科院一区 Top · ESI 高被引论文"
+  venue: "Mechanical Systems and Signal Processing | 影响因子 10.2 · 中科院一区 Top · <b style='color:#d92d20'>ESI 高被引论文</b>"
 
 - year: 2022
   title: "Adversarial Mutual Information-Guided Single Domain Generalization Network for Intelligent Fault Diagnosis"
   authors: "**C. Zhao**, W. Shen"
-  venue: "IEEE Transactions on Industrial Informatics | 影响因子 9.9 · 中科院一区 Top · ESI 高被引论文"
+  venue: "IEEE Transactions on Industrial Informatics | 影响因子 9.9 · 中科院一区 Top · <b style='color:#d92d20'>ESI 高被引论文</b>"
 
 - year: 2022
   title: "Dual Adversarial Network for Cross-Domain Open Set Fault Diagnosis"
   authors: "**C. Zhao**, W. Shen"
-  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · ESI 高被引论文"
+  venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · <b style='color:#d92d20'>ESI 高被引论文</b>"
 
 - year: 2022
   title: "Adaptive open set domain generalization network: Learning to diagnose unknown faults under unknown working conditions"
