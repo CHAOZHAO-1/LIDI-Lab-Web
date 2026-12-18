@@ -1,28 +1,24 @@
 # 开源数据集与代码。link 为空时显示“即将发布”。
 - name: HUSTbearing Dataset
   desc: XXXXXXXXXXX
-  tags: [XXXXXXX]
-  note: XXXXXX
+  tags: [稳定/时变工况，单一/复合故障，不同故障程度，振动信号]  
   link: "https://github.com/CHAOZHAO-1/HUSTbearing-dataset"
   image: "/assets/dataset1.png"  
 
 - name: HUSTgearbox Dataset
-  desc: XXXXXXXXXXX
-  tags: [XXXXXXX]
-  note: XXXXXX
+  desc: XXXX
+  tags: [稳定/时变工况，振动信号]    
   link: "https://github.com/CHAOZHAO-1/HUSTgearbox-dataset"
   image: "/assets/dataset2.png"  
 
 - name: HUSTmotor Dataset
   desc: XXXXXXXXXXX
-  tags: [XXXXXXX]
-  note: XXXXXX
+  tags: [稳定，振动/声学信号]      
   link: "https://github.com/CHAOZHAO-1/HUSTmotor-multi-modal-dataset"
   image: "/assets/dataset3.png"  
 
 - name: HUSTTransmissionsystem Dataset
-  desc: XXXXXXXXXXX
-  tags: [XXXXXXX]
-  note: XXXXXX
+  desc: [稳定/时变工况，振动信号]     
+  tags: [XXXXXXX]  
   link: "https://github.com/CHAOZHAO-1/HUSTTransmissionsystem-dataset"
   image: "/assets/dataset4.png"  
