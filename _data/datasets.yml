@@ -1,8 +1,28 @@
 # 开源数据集与代码。link 为空时显示“即将发布”。
-- name: XXXXXX
+- name: HUSTbearing Dataset
   desc: XXXXXXXXXXX
   tags: [XXXXXXX]
   note: XXXXXX
-  link: ""
-  image: "/assets/dataset1.jpg"  
+  link: "https://github.com/CHAOZHAO-1/HUSTbearing-dataset"
+  image: "/assets/dataset1.png"  
 
+- name: HUSTgearbox Dataset
+  desc: XXXXXXXXXXX
+  tags: [XXXXXXX]
+  note: XXXXXX
+  link: "https://github.com/CHAOZHAO-1/HUSTgearbox-dataset"
+  image: "/assets/dataset2.png"  
+
+- name: HUSTmotor Dataset
+  desc: XXXXXXXXXXX
+  tags: [XXXXXXX]
+  note: XXXXXX
+  link: "https://github.com/CHAOZHAO-1/HUSTmotor-multi-modal-dataset"
+  image: "/assets/dataset3.png"  
+
+- name: HUSTTransmissionsystem Dataset
+  desc: XXXXXXXXXXX
+  tags: [XXXXXXX]
+  note: XXXXXX
+  link: "https://github.com/CHAOZHAO-1/HUSTTransmissionsystem-dataset"
+  image: "/assets/dataset4.png"  
