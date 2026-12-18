@@ -93,3 +93,20 @@ h3 { font-size: 17px; margin: 20px 0 6px; }
 .brand { flex-direction: row; align-items: center; gap: 12px; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
 .brand-logo { height: 44px; width: auto; }
+
+.member img, .member .avatar {
+  width: 150px;
+  height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.leader img, .leader .avatar {
+  width: 150px;
+  height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: top center;
+}
+
