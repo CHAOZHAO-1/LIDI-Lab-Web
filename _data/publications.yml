@@ -5,17 +5,26 @@
   title: "Adaptive Generalization: An Active Perception Framework for Robust Intelligent Fault Diagnosis under Dynamic Environments"
   authors: "**C. Zhao**, W. Shen, E Zio, H Ma"
   venue: "Engineering Applications of Artificial Intelligence | 影响因子 9 · 中科院一区 Top"
+  links:
+    - { name: 开源代码, url: "https://github.com/CHAOZHAO-1/SGTA" }
+    - { name: 中文讲解, url: "https://mp.weixin.qq.com/s/YCS0frHdZVHFHc9FHpZcww" }
 
 - year: 2025
   title: "Multimodal unified generalization and translation network for intelligent fault diagnosis under dynamic environments"
   authors: "**C. Zhao**, W. Shen, E Zio, H Ma"
   venue: "Engineering Applications of Artificial Intelligence | 影响因子 9 · 中科院一区 Top"
+  links:
+    - { name: 开源代码, url: "https://github.com/CHAOZHAO-1/MUGTN" }
+    - { name: 中文讲解, url: "https://mp.weixin.qq.com/s/kwET7iqH2-sAzctNoazllw" }
 
 - year: 2025
   title: "Environment-Aware graph relational reasoning for interpretable and generalizable mechanical transmission system distributed fault diagnosis"
   authors: "**C. Zhao**, W. Shen, E Zio, H Ma"
   venue: "Expert Systems with Applications | 影响因子 9.4 · 中科院一区 Top"
-
+  links:
+    - { name: 开源代码, url: "https://github.com/CHAOZHAO-1/EAGRR" }
+    - { name: 中文讲解, url: "https://mp.weixin.qq.com/s/EqAjCq72PHovYggL2CF36g" }
+  
 - year: 2024
   title: "Domain Generalization for Cross-Domain Fault Diagnosis: an Application-oriented Perspective and a Benchmark Study"
   authors: "**C. Zhao**, E Zio, W. Shen"
