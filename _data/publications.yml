@@ -29,7 +29,10 @@
   title: "Domain Generalization for Cross-Domain Fault Diagnosis: an Application-oriented Perspective and a Benchmark Study"
   authors: "**C. Zhao**, E Zio, W. Shen"
   venue: "Reliability Engineering and System Safety | 影响因子 13.7 · 中科院一区 Top · <b style='color:#d92d20'>ESI 热点/高被引论文</b>"
-
+  links:
+    - { name: 开源代码, url: "https://github.com/CHAOZHAO-1/Domain-generalization-fault-diagnosis-benchmark" }
+    - { name: 中文讲解, url: "https://mp.weixin.qq.com/s/g-tU1I0pDOeiH24vGZ4E3g" }
+  
 - year: 2024
   title: "Imbalanced domain generalization via Semantic-Discriminative augmentation for intelligent fault diagnosis"
   authors: "**C. Zhao**, W. Shen"
@@ -39,6 +42,10 @@
   title: "A federated distillation domain generalization framework for machinery fault diagnosis with data privacy"
   authors: "**C. Zhao**, W. Shen"
   venue: "Engineering Applications of Artificial Intelligence | 影响因子 9 · 中科院一区 Top"
+  links:
+    - { name: 开源代码, url: "https://github.com/CHAOZHAO-1/FDDG" }
+    - { name: 中文讲解, url: "https://mp.weixin.qq.com/s/QHjo7_jVypDXLjBNsPiKBw" }
+    
 
 - year: 2024
   title: "Multi-domain Class-imbalance Generalization with Fault Relationship-induced Augmentation for Intelligent Fault Diagnosis"
