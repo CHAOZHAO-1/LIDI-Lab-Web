@@ -1,10 +1,11 @@
 ---
 layout: default
-title: 开源数据集与代码
+title: 开源数据集
 permalink: /datasets/
 ---
 
-我们将尽可能开放共享数据、代码与评测基准，以提升研究的可复现性，促进方法间的公平比较，并为相关领域研究者开展科研工作提供支持。
+<p style="font-size: 20px; line-height: 1.9; color: #1f4e8c; font-weight: 500;">我们尽可能开放共享数据、代码与评测基准，以提升研究的可复现性，促进方法间的公平比较，并为相关领域研究者开展科研工作提供支持。</p>
+
 
 <div class="ds-list">
 {% for d in site.data.datasets %}
