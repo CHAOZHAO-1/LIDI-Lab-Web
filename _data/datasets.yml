@@ -1,29 +1,8 @@
 # 开源数据集与代码。link 为空时显示“即将发布”。
 - name: XXXXXX
-  desc: XXXXXXX
-  tags: [XXXX, XXXX, XXX]
-  link: ""
+  desc: XXXXXXXXXXX
+  tags: [XXXXXXX]
   note: XXXXXX
+  link: ""
+  image: "/assets/dataset1.jpg"  
 
-- name: XXXXXX
-  desc: XXXXXXX
-  tags: [XXXX, XXXX, XXX]
-  link: ""
-  note: XXXXXX
-
-- name: XXXXXX
-  desc: XXXXXXX
-  tags: [XXXX, XXXX, XXX]
-  link: ""
-  note: XXXXXX
-
-- name: XXXXXX
-  desc: XXXXXXX
-  tags: [XXXX, XXXX, XXX]
-  link: ""
-  note: XXXXXX
-  
-# - name: 某某方法官方代码
-#   desc: 一句话说明
-#   tags: [PyTorch, 域泛化]
-#   link: "https://github.com/your-org/repo"
