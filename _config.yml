@@ -5,8 +5,8 @@ affiliation: 东北大学 机械工程与自动化学院
 lab: 航空动力装备振动及控制教育部重点实验室
 description: 东北大学工业数据智能实验室页：智能故障诊断、领域泛化、数模混合建模及其在高端装备中的应用。
 lang: zh-CN
-email: your_email@example.com        # 改成真实邮箱
-address: 辽宁省沈阳市 东北大学      # 请补充到楼栋/房间号
+email: your_email@example.com       
+address: 辽宁省沈阳市东北大学南湖校区新机械楼335
 github: "https://github.com/CHAOZHAO-1/LIDI-Lab-Web"
 
 # ===== 部署地址 =====
@@ -19,7 +19,7 @@ baseurl: "/LIDI-Lab-Web"
 nav:
   - { title: 首页, url: / }
   - { title: 研究方向, url: /research/ }
-  - { title: 论文成果, url: /publications/ }
+  - { title: 学术成果, url: /publications/ }
   - { title: 团队成员, url: /members/ }
   - { title: 开源数据集与代码, url: /datasets/ }
   - { title: 新闻动态, url: /news/ }
