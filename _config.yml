@@ -18,9 +18,9 @@ baseurl: "/LIDI-Lab-Web"
 # ===== 导航栏 =====
 nav:
   - { title: 首页, url: / }
-  - { title: 研究方向, url: /research/ }
-  - { title: 学术成果, url: /publications/ }
+  - { title: 研究方向, url: /research/ } 
   - { title: 团队成员, url: /members/ }
+  - { title: 学术成果, url: /publications/ }
   - { title: 开源数据集与代码, url: /datasets/ }
   - { title: 新闻动态, url: /news/ }
   - { title: 招生与联系, url: /join/ }
