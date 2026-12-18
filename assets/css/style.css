@@ -117,3 +117,13 @@ h3 { font-size: 17px; margin: 20px 0 6px; }
 /* 研究方向，如“虚实融合故障诊断” */
 .member p { font-size: 15px; color: #1c2430; margin: 8px 0 0; }
 
+/* 负责人介绍卡片 */
+.leader { padding: 26px 28px; gap: 28px; background: linear-gradient(135deg, #f7f9fc, #ffffff); border-left: 5px solid #1f4e8c; border-radius: 12px; }
+.leader h3 { font-size: 28px; color: #1f4e8c; margin: 0 0 4px; }
+.leader h3 .muted { font-size: 17px; font-weight: 400; color: #667085; margin-left: 10px; }
+.leader ul { list-style: none; padding: 0; margin: 14px 0; }
+.leader li { position: relative; padding-left: 20px; margin: 10px 0; font-size: 16px; line-height: 1.85; color: #1c2430; }
+.leader li::before { content: ""; position: absolute; left: 0; top: 0.8em; width: 8px; height: 8px; border-radius: 50%; background: #1f4e8c; }
+.leader p.muted { font-size: 15px; color: #444; margin: 14px 0 0; padding-top: 12px; border-top: 1px dashed #d0d5dd; }
+.leader img, .leader .avatar { width: 150px; height: 200px; border-radius: 8px; object-fit: cover; object-position: top center; }
+
