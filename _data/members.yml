@@ -15,16 +15,16 @@
 
 - group: 硕士研究生
   people:  
-  - { name: 范钟华, role: 2026级硕士, research: "跨工况故障诊断", photo: "/assets/fanzhonghua.jpg", email: "" }
-  - { name: 周超, role: 2026级硕士, research: "跨工况故障诊断", photo: "/assets/zhouchao.jpg", email: "" }
-  - { name: 袁乐乐, role: 2027级硕士, research: "跨工况故障诊断", photo: "", email: "" }
-  - { name: 郑鹭慧, role: 2027级硕士, research: "跨工况故障诊断", photo: "/assets/zhengluhui.jpg", email: "" }
-  - { name: 柳慧媛, role: 2027级硕士, research: "跨工况故障诊断", photo: "/assets/liuhuiyuan.jpg", email: "" }
-  - { name: 昝永琪, role: 2027级硕士, research: "跨工况故障诊断", photo: "/assets/zanyongqi.jpg", email: "" }
+  - { name: 范钟华, role: 2026级硕士生, research: "虚实融合故障诊断", photo: "/assets/fanzhonghua.jpg", email: "" }
+  - { name: 周超, role: 2026级硕士生, research: "虚实融合故障诊断", photo: "/assets/zhouchao.jpg", email: "" }
+  - { name: 袁乐乐, role: 2027级硕士生, research: "大模型推理泛化", photo: "", email: "" }
+  - { name: 郑鹭慧, role: 2027级硕士生, research: "智能体驱动仿真", photo: "/assets/zhengluhui.jpg", email: "" }
+  - { name: 柳慧媛, role: 2027级硕士生, research: "自适应泛化诊断", photo: "/assets/liuhuiyuan.jpg", email: "" }
+  - { name: 昝永琪, role: 2027级硕士生, research: "自适应泛化诊断", photo: "/assets/zanyongqi.jpg", email: "" }
 
 - group: 本科实习生
   people: 
-  - { name: 袁睿楠, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
-  - { name: 何浩宇, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
-  - { name: 陈德豪, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
-  - { name: 万文琪, role: 2024级学士, research: "转子碰摩诊断", photo: "", email: "" }
+  - { name: 袁睿楠, role: 2024级本科生, research: "多源异构数据预处理及评价", photo: "", email: "" }
+  - { name: 何浩宇, role: 2024级本科生, research: "传动系统故障定位", photo: "", email: "" }
+  - { name: 陈德豪, role: 2024级本科生, research: "虚实融合故障诊断", photo: "", email: "" }
+  - { name: 万文琪, role: 2024级本科生, research: "虚实融合故障诊断", photo: "", email: "" }
