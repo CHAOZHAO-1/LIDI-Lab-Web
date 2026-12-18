@@ -140,4 +140,12 @@ h3 { font-size: 17px; margin: 20px 0 6px; }
   .ds-img { width: 100%; }
 }
 
+/* 招生与联系页 */
+.join-card { border-top: 4px solid #1f4e8c; }
+.join-card h3 { color: #1f4e8c; margin-top: 0; font-size: 20px; }
+.join-list { padding-left: 0; list-style: none; margin: 10px 0; }
+.join-list li { position: relative; padding-left: 22px; margin: 10px 0; font-size: 16px; }
+.join-list li::before { content: "✓"; position: absolute; left: 0; color: #1f4e8c; font-weight: 700; }
+.contact-box { background: #e8f0fa; border-radius: 12px; padding: 18px 24px; }
+.contact-box p { margin: 8px 0; }
 
