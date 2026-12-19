@@ -13,7 +13,7 @@ permalink: /join/
   </div>
   <div class="card join-card">
     <h3>本科实习生</h3>
-    <p>欢迎具备较好数理与编程基础、对科研有热情的同学。</p>
+    <p>每年计划招收 <strong>8 名</strong>。欢迎具备较好数理与编程基础、对科研有热情的同学。</p>
   </div>
 </div>
 
