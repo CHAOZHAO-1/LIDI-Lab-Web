@@ -3,25 +3,25 @@
 # link 为空时显示“即将发布”
 
 - name: HUSTbearing Dataset
-  desc: XXXXXXXXXXX
+  desc: 面向滚动轴承故障诊断的振动数据集，涵盖单一与复合缺陷状态以及稳定/变转速运行场景，适合用于评估跨工况的诊断方法。
   tags: ["稳定/时变工况", "单一/复合故障", "不同故障程度", "振动信号"]
   link: "https://github.com/CHAOZHAO-1/HUSTbearing-dataset"
   image: "/assets/dataset1.png"
 
 - name: HUSTgearbox Dataset
-  desc: XXXXXXXXXXX
+  desc: 面向齿轮箱健康监测的振动数据集，覆盖正常、断齿、缺齿等典型状态及多组载荷与稳态/时变转速工况，适合用于评估跨工况的诊断方法。
   tags: ["稳定/时变工况", "振动信号"]
   link: "https://github.com/CHAOZHAO-1/HUSTgearbox-dataset"
   image: "/assets/dataset2.png"
 
 - name: HUSTmotor Dataset
-  desc: XXXXXXXXXXX
+  desc: 面向电机故障诊断的多模态数据集，同步采集振动与声学信号并覆盖多档转速工况，适合用于评估多模态融合的诊断方法。
   tags: ["稳定工况", "振动信号", "声学信号", "多模态"]
   link: "https://github.com/CHAOZHAO-1/HUSTmotor-multi-modal-dataset"
   image: "/assets/dataset3.png"
 
 - name: HUSTTransmissionsystem Dataset
-  desc: XXXXXXXXXXX
+  desc: 面向机械传动系统的开源故障数据集，可用于复杂传动链路的故障定位与诊断方法验证。
   tags: ["稳定/时变工况", "振动信号"]
   link: "https://github.com/CHAOZHAO-1/HUSTTransmissionsystem-dataset"
   image: "/assets/dataset4.png"
