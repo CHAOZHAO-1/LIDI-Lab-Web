@@ -171,3 +171,19 @@ h3 { font-size: 17px; margin: 20px 0 6px; }
 .grid.wide .card p { line-height: 1.9; color: #344054; }
 @media (max-width: 760px) { .grid.wide { grid-template-columns: 1fr; } }
 
+/* 研究方向页：左图右文，左右交替 */
+.rs-list { display: flex; flex-direction: column; gap: 28px; }
+.rs-row { display: flex; gap: 32px; align-items: center; padding: 22px; border: 1px solid #dbe5f3; border-radius: 16px; background: linear-gradient(180deg, #f4f8fe 0%, #ffffff 60%); }
+.rs-row.rs-reverse { flex-direction: row-reverse; }
+.rs-img { flex: none; width: 42%; }
+.rs-img img { width: 100%; height: 240px; object-fit: cover; border-radius: 12px; display: block; box-shadow: 0 6px 18px rgba(31, 78, 140, .15); }
+.rs-ph { width: 100%; height: 240px; border-radius: 12px; background: linear-gradient(135deg, #1f4e8c, #4a90d9); color: rgba(255, 255, 255, .35); font-size: 90px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.rs-body { flex: 1; }
+.rs-num { font-size: 38px; font-weight: 800; color: #1f4e8c; opacity: .18; line-height: 1; }
+.rs-body h3 { font-size: 22px; color: #1f4e8c; margin: 4px 0 12px; }
+.rs-body p { line-height: 1.9; color: #344054; }
+@media (max-width: 760px) {
+  .rs-row, .rs-row.rs-reverse { flex-direction: column; align-items: stretch; }
+  .rs-img { width: 100%; }
+}
+
