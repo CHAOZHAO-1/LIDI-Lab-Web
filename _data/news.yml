@@ -8,12 +8,15 @@
 
 - date: 2026-11-06
   text: "赵超老师参加国际会议ICSMD2026，并汇报了实验室本科生何浩宇同学的论文“Selective Spectral Fusion-Based Mechanical Transmission System Intelligent Fault Localization under Dynamic Environment”。"
+  image: "2026-11-06.png"
 
 - date: 2026-10-16
   text: "赵超老师参加国际智能制造创新论坛暨《工程·智能制造》期刊首次编委会。"
+  image: "2026-10-16.png"
 
 - date: 2026-10-08
   text: "赵超老师连续第二年入选美国斯坦福大学发布的“全球前2%顶尖科学家榜单”。"
+  image: "2026-10-08.png"
 
 - date: 2026-09-23
   text: "学术论文“Imbalanced domain generalization via Semantic-Discriminative augmentation for intelligent fault diagnosis”入选ESI高被引论文。"
@@ -23,6 +26,7 @@
 
 - date: 2026-08-27
   text: "赵超老师指导的实验室本科生袁睿楠同学，获得2026年中国大学生机械工程创新创意大赛一等奖。"
+  image: "2026-08-27.png"
 
 - date: 2026-08-26
   text: "赵超老师申请的国自然青年基金（C类）项目“机理与数据融合的航空薄辐板锥齿轮系统跨域泛化智能诊断研究”获批。"
